@@ -426,7 +426,7 @@ path.combo {
 </g>
 <g transform="translate(573, 349) rotate(-15.0)" class="key keypos-71">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
-<text x="0" y="0" class="key tap">F9</text>
+<text x="0" y="0" class="key tap">RALT</text>
 </g>
 <g transform="translate(635, 361) rotate(-15.0)" class="key keypos-72">
 <rect rx="6" ry="6" x="-26" y="-54" width="52" height="108" class="key"/>
